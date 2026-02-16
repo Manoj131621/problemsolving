@@ -1,0 +1,4 @@
+map is used when you want to convert one array into annother array of same length
+filter is used when you want to select some elements and remove others
+reduce is used when you want to convert an array into ONE value.
+

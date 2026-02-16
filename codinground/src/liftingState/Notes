@@ -1,0 +1,10 @@
+If two components need same data -> move state to parent
+
+Lifting state up means moving the state from a child component to its nearest common parent so that
+multiple child components can share and update the same data.
+
+When two or more components need the same data, we move the state to their parent - this is called
+lifting state up
+
+Lifting state up is a React Pattern where shared state is moved to the closest common parent
+component and passed down to child components
